@@ -1,0 +1,49 @@
+{
+  "name": "webarf",
+  "version": "0.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "Specification-focused JavaScript primitives for MPEG Avatar Representation Format documents, ARFZ archives, tensors, and AAU streams.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./examples/blendshape-animation": {
+      "types": "./examples/blendshape-animation.d.ts",
+      "import": "./examples/blendshape-animation.js"
+    }
+  },
+  "files": [
+    "src",
+    "examples",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node --check src/*.js && node --check examples/*.js && node --check test/*.test.js",
+    "typecheck": "tsc -p tsconfig.json",
+    "pack:check": "npm pack --dry-run"
+  },
+  "keywords": [
+    "arf",
+    "arfz",
+    "aau",
+    "avatar",
+    "mpeg",
+    "web"
+  ],
+  "dependencies": {
+    "jszip": "3.10.1"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
