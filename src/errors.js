@@ -1,3 +1,6 @@
+// Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+// SPDX-License-Identifier: Apache-2.0
+
 export class WebArfError extends Error {
   constructor(message, options = {}) {
     super(message, options);

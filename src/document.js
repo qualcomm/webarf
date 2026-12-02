@@ -1,3 +1,6 @@
+// Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+// SPDX-License-Identifier: Apache-2.0
+
 import { ARF_SIGNATURE, ARF_VERSION } from './constants.js';
 import { ArfValidationError } from './errors.js';
 

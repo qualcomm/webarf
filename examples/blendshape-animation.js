@@ -1,3 +1,6 @@
+// Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+// SPDX-License-Identifier: Apache-2.0
+
 import { createAnimationPipeline } from '../src/index.js';
 
 const MAX_AAU_ID = 0xffff;

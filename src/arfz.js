@@ -1,3 +1,6 @@
+// Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+// SPDX-License-Identifier: Apache-2.0
+
 import JSZip from 'jszip';
 
 import { DEFAULT_ARFZ_LIMITS } from './constants.js';

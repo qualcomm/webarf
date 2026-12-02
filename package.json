@@ -2,7 +2,7 @@
   "name": "webarf",
   "version": "0.1.0",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "Apache-2.0",
   "description": "Specification-focused JavaScript primitives for MPEG Avatar Representation Format documents, ARFZ archives, tensors, and AAU streams.",
   "type": "module",
   "main": "./src/index.js",

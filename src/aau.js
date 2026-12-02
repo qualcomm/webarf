@@ -1,3 +1,6 @@
+// Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+// SPDX-License-Identifier: Apache-2.0
+
 import { AAU_UNIT_NAME, AAU_UNIT_TYPE, DEFAULT_AAU_LIMITS } from './constants.js';
 import { AauError } from './errors.js';
 

@@ -1,3 +1,6 @@
+// Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+// SPDX-License-Identifier: Apache-2.0
+
 export const ARF_SIGNATURE: 'ARF';
 export const ARF_VERSION: '1.0';
 export const ARFZ_MIME_TYPE: 'model/vnd.mpeg.arf+zip';

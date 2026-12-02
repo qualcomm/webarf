@@ -1,3 +1,6 @@
+// Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+// SPDX-License-Identifier: Apache-2.0
+
 export const JOINT_ANIMATION_STAGES = Object.freeze([
   'decodeJointPose',
   'forwardKinematics',
