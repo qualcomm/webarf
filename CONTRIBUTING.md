@@ -10,7 +10,7 @@ In general, contributors should develop on branches based off of `main` and pull
 
 ## Submitting a pull request
 
-1. Please read our [code of conduct](CODE-OF-CONDUCT.md) and [license](https://www.apache.org/licenses/LICENSE-2.0).
+1. Please read our [code of conduct](CODE-OF-CONDUCT.md) and [license](LICENSE).
 1. [Fork](https://github.com/qualcomm/webarf/fork) and clone the repository.
 
     ```bash
